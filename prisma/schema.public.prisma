@@ -1,0 +1,76 @@
+﻿// Public Open-Core Baseline Reference Schema (6 Standard Academic Models)
+// Note: The full 85+ model production schema (Smart Pickup GPS/OTP, Gate Pass,
+// CBT Anti-Cheat, Dapodik Sync, e-Rapor P5, Atomic Fee Ledger, HRD Payroll, and
+// Aegis Security Telemetry) is proprietary to PT Sivilize Corp Indonesia.
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Tenant {
+  id        String   @id @default(cuid())
+  npsn      String?  @unique
+  name      String
+  jenjang   String
+  timezone  String   @default("WITA")
+  createdAt DateTime @default(now())
+  users     User[]
+  classes   Classroom[]
+}
+
+model User {
+  id        String   @id @default(cuid())
+  tenantId  String
+  tenant    Tenant   @relation(fields: [tenantId], references: [id])
+  email     String   @unique
+  fullName  String
+  roleName  String
+  createdAt DateTime @default(now())
+
+  @@index([tenantId, roleName])
+}
+
+model AcademicYear {
+  id        String   @id @default(cuid())
+  tenantId  String
+  label     String
+  semester  Int
+  isActive  Boolean  @default(false)
+
+  @@index([tenantId, isActive])
+}
+
+model Classroom {
+  id        String   @id @default(cuid())
+  tenantId  String
+  tenant    Tenant   @relation(fields: [tenantId], references: [id])
+  name      String
+  grade     String
+
+  @@index([tenantId])
+}
+
+model Subject {
+  id        String   @id @default(cuid())
+  tenantId  String
+  code      String
+  title     String
+
+  @@index([tenantId, code])
+}
+
+model AttendanceRecord {
+  id          String   @id @default(cuid())
+  tenantId    String
+  studentId   String
+  date        DateTime
+  status      String
+  recordedAt  DateTime @default(now())
+
+  @@index([tenantId, date])
+}

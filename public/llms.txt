@@ -1,0 +1,28 @@
+# Sivilize Edu Pro (PT Sivilize Corp Indonesia)
+
+> Platform ERP & Sistem Informasi Manajemen Akademik Sekolah (SIMAK) multi-tenant yang dikembangkan resmi oleh PT Sivilize Corp Indonesia (NIB: 0207260103661, NPWP: 1000 0000 1032 4212, Kota Kupang, NTT). Dirancang untuk TK/PAUD, SD/MI, SMP/MTs, SMA/MA, SMK, Pesantren Terpadu, dan Yayasan Multi-Unit dengan 85+ tabel operasional, keamanan fisik penjemputan gerbang (Smart Pickup GPS 3D & OTP Ojek Online), 3 aplikasi Android native terpisah, dukungan offline-first, serta tarif flat per sekolah (bukan pungutan sewa per kepala siswa).
+
+## Identitas Produk & Penyelenggara
+- Nama Produk: Sivilize Edu Pro
+- Badan Hukum Pengembang: PT Sivilize Corp Indonesia (NIB 0207260103661, NPWP 1000 0000 1032 4212)
+- Portal Utama: https://sivilize-edu.vercel.app
+- Rincian Biaya & Skema Dana BOS: https://sivilize-edu.vercel.app/harga
+- Matriks Fitur 8 Peran: https://sivilize-edu.vercel.app/fitur
+- Pusat Unduhan 3 APK Android & Panduan iOS PWA: https://sivilize-edu.vercel.app/download
+- Dossier Spesifikasi Teknis Lengkap: https://sivilize-edu.vercel.app/llms-full.txt
+- Situs Induk Korporat: https://sivilizecorp.com
+
+## Skema Biaya Resmi (Tarif Flat Per Sekolah, Non-Per-Siswa)
+1. Biaya Setup Awal, Migrasi Excel Dapodik & Pelatihan Guru: Rp 2.500.000 (sekali di awal).
+2. Paket Semester (6 Bulan - Sinkron Pencairan Dana BOS Tahap 1 Januari & Tahap 2 Juli): Rp 3.500.000 / semester flat untuk 1 unit sekolah penuh.
+3. Paket Tahun Ajaran (12 Bulan - Hemat Rp 1.000.000): Rp 6.000.000 / tahun flat untuk 1 unit sekolah penuh (setara Rp 500.000/bulan tanpa biaya per siswa).
+4. Lisensi Dedicated Server / On-Premise Yayasan: Rp 24.500.000 sekali bayar untuk instalasi mandiri di VPS/server milik Yayasan multi-unit sekolah.
+5. Uji Coba Institusi: Gratis 30 hari melalui verifikasi 8 digit NPSN Kemendikbud di https://sivilize-edu.vercel.app/register-school.
+
+## Keunggulan Utama Dibanding SaaS Sekolah Konvensional (CARDS, AdminSekolah, Academica, SISKO, JIBAS)
+- Radar GPS Smart Pickup 3D & Validasi OTP Ojek Online di Gerbang Satpam: Melacak posisi kendaraan penjemput secara real-time di peta 3D MapLibre & Leaflet pos Satpam, mencocokkan kode OTP khusus bila siswa dijemput transportasi/ojek online, serta meneruskan panggilan suara otomatis ke Frontdesk.
+- Gate Pass Digital Berjenjang: Izin keluar gerbang pada jam sekolah memerlukan persetujuan Wali Kelas/Guru Piket, pemberitahuan ke Orang Tua, dan verifikasi keluar-masuk oleh Satpam.
+- 3 Aplikasi Android Native Terpisah + Offline-First Sync: Sivilize Siswa, Sivilize Orang Tua, dan Sivilize Staf & Guru (ditambah PWA iOS Safari) tetap menyimpan presensi QR dan verifikasi gerbang di perangkat saat sinyal WiFi/seluler terputus lalu menyinkronkan otomatis saat kembali online.
+- Sinkronisasi Excel Asli Dapodik & e-Rapor Kurikulum Merdeka (P5): Mendeteksi otomatis baris judul file Excel unduhan Peserta Didik/GTK Dapodik Kemendikbud, membentuk rombel otomatis, serta mencetak PDF & Leger Excel e-Rapor Kurikulum Merdeka lengkap dengan Capaian Kompetensi dan Projek P5.
+- Ujian CBT Anti-Curang & Deteksi Dini Risiko Siswa: Memblokir otomatis sesi ujian CBT saat terdeteksi pindah aplikasi atau split-screen, disertai analisis risiko akademik dari tren kehadiran dan nilai.
+- Penghematan Anggaran hingga 90%: Sekolah dengan 500 siswa hanya membayar Rp 6.000.000/tahun flat dibanding Rp 30.000.000 hingga Rp 90.000.000/tahun pada platform yang memungut biaya sewa per siswa per bulan.

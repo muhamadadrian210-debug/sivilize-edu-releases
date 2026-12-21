@@ -1,0 +1,13 @@
+﻿{
+  "name": "@sivilizecorp/edu-pro-open-core",
+  "version": "2.2.25",
+  "private": false,
+  "description": "Public Open-Core type contracts, baseline schema, and official Android APK distribution reference for Sivilize Edu Pro by PT Sivilize Corp Indonesia.",
+  "homepage": "https://sivilize-edu.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/muhamadadrian210-debug/sivilize-edu-releases.git"
+  },
+  "author": "PT Sivilize Corp Indonesia (NIB 0207260103661)",
+  "license": "SEE LICENSE IN LICENSE.md"
+}
